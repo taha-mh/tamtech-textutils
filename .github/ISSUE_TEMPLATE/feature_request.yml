@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose an improvement or a new browser-based text tool.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy and dependencies
+      description: Can the feature run fully in the browser without external services?
+

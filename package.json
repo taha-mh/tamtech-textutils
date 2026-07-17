@@ -1,0 +1,11 @@
+{
+  "name": "tamtech-textutils",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free private browser-based text utilities.",
+  "scripts": {
+    "test": "node scripts/validate.mjs"
+  },
+  "license": "MIT"
+}
+
